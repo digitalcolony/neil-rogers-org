@@ -3,7 +3,6 @@ import Footer from "../components/Footer.astro";
 import Navigation from "../components/Navigation.astro";
 import "../styles/global.css";
 import { ClientRouter } from "astro:transitions";
-import { AstroFont } from "astro-font";
 
 export interface Props {
 	title: string;
@@ -56,32 +55,11 @@ Astro.response.headers.set("Cache-Control", "max-age=3607");
 		<title>{title}</title>
 
 		<ClientRouter />
-
-		<AstroFont
-			config={[
-				{
-					src: [],
-					name: "Rubik",
-					// Google Fonts URL
-					googleFontsURL:
-						"https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&family=Rubik:wght@400;700&display=swap",
-					preload: true,
-					display: "swap",
-					selector: "body",
-					fallback: "sans-serif",
-				},
-				{
-					src: [],
-					name: "Roboto Mono",
-					// Google Fonts URL
-					googleFontsURL:
-						"https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap",
-					preload: true,
-					display: "swap",
-					selector: "body",
-					fallback: "monospace",
-				},
-			]}
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap"
 		/>
 	</head>
 

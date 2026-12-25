@@ -68,7 +68,7 @@ The Neil Rogers Show was a legendary radio talk show that entertained listeners 
 
 ### Prerequisites
 
-- Node.js 22+
+- Node.js >=22.23.4
 - npm or yarn
 
 ### Installation
